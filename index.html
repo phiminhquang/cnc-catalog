@@ -8,8 +8,8 @@
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Catalog CNC">
-<title>Catalog Mẫu CNC Xưởng Mộc (415 mẫu)</title>
+<meta name="apple-mobile-web-app-title" content="CNC Minh Thủy">
+<title>Xưởng CNC Minh Thủy — Catalog 415 Mẫu CNC</title>
 <style>
   :root {
     --bg: #FAF5F2;
@@ -42,20 +42,41 @@
   /* Header */
   .topbar {
     background: var(--wood); color: #FFFBF7;
-    padding: 14px 16px 12px;
+    padding: 14px 16px 13px;
   }
-  .topbar-inner {
-    max-width: 1160px; margin: 0 auto;
-    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  .topbar-inner { max-width: 1160px; margin: 0 auto; }
+  .topbar-main {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
   }
-  .brand h1 { margin: 0; font-size: 1.15rem; font-weight: 700; }
-  .brand p { margin: 2px 0 0; font-size: 0.81rem; color: #E7D5C5; }
+  .brand h1 { margin: 0; font-size: 1.2rem; font-weight: 700; letter-spacing: 0.01em; }
+  .brand p { margin: 3px 0 0; font-size: 0.81rem; color: #E7D5C5; }
   .stat-pill {
     background: rgba(255,255,255,0.14);
     border: 1px solid rgba(255,255,255,0.22);
     border-radius: 999px;
-    padding: 5px 12px; font-size: 0.82rem; font-weight: 600; white-space: nowrap;
+    padding: 5px 11px; font-size: 0.8rem; font-weight: 600; white-space: nowrap; flex-shrink: 0;
   }
+  .contact-row {
+    margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+  }
+  .contact-btn {
+    min-height: 36px; padding: 6px 12px; border-radius: 10px;
+    font-size: 0.82rem; font-weight: 700; text-decoration: none;
+    display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;
+  }
+  .contact-btn.call {
+    background: rgba(255,255,255,0.15); color: #FFFBF7; border: 1px solid rgba(255,255,255,0.24);
+  }
+  .contact-btn.zalo {
+    background: #005CE6; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.18);
+  }
+  .site-footer {
+    max-width: 1160px; margin: 22px auto 0; padding: 18px 14px 90px;
+    border-top: 1px solid var(--border); text-align: center;
+    color: var(--ink-muted); font-size: 0.84rem;
+  }
+  .site-footer strong { color: var(--wood); }
+  .site-footer .shop-addr { margin: 4px 0 0; font-size: 0.82rem; }
 
   /* Sticky 2-tier Filter Bar */
   .controls {
@@ -315,10 +336,16 @@
   }
   .modal-cta-row { display: flex; gap: 8px; }
   .btn-copy {
-    flex: 1; min-height: 48px; border-radius: 12px;
+    flex: 1; min-height: 48px; padding: 0 12px; border-radius: 12px;
     background: var(--wood); color: #FFF;
-    font-size: 0.94rem; font-weight: 700;
-    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    font-size: 0.9rem; font-weight: 700;
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  }
+  .btn-zalo-modal {
+    flex: 1.15; min-height: 48px; padding: 0 12px; border-radius: 12px;
+    background: #005CE6; color: #FFF;
+    font-size: 0.9rem; font-weight: 700;
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
   }
   .btn-fav-modal {
     min-width: 52px; min-height: 48px; padding: 0 14px; border-radius: 12px;
@@ -346,11 +373,27 @@
 
 <header class="topbar">
   <div class="topbar-inner">
-    <div class="brand">
-      <h1>Catalog Mẫu CNC Xưởng Mộc</h1>
-      <p>Chọn Vị trí + Kiểu hoa văn để lọc nhanh cho khách</p>
+    <div class="topbar-main">
+      <div class="brand">
+        <h1>Xưởng CNC Minh Thủy</h1>
+        <p>Vách ngăn • Phòng thờ • Cánh tủ • Cắt CNC theo kích thước</p>
+      </div>
+      <div class="stat-pill">415 mẫu</div>
     </div>
-    <div class="stat-pill">415 mẫu</div>
+    <div class="contact-row">
+      <a class="contact-btn call" href="tel:0912651236">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        <span>Gọi 0912.651.236</span>
+      </a>
+      <a class="contact-btn zalo" href="https://zalo.me/0912651236" target="_blank" rel="noopener">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+        </svg>
+        <span>Nhắn Zalo tư vấn</span>
+      </a>
+    </div>
   </div>
 </header>
 
@@ -404,6 +447,12 @@
   </div>
 </main>
 
+<footer class="site-footer">
+  <div><strong>Xưởng CNC Minh Thủy</strong> • Hotline / Zalo: <a href="tel:0912651236" style="color:var(--wood);font-weight:700;text-decoration:none">0912.651.236</a></div>
+  
+  <div style="margin-top:4px;font-size:0.78rem">Nhận cắt CNC vách ngăn, phòng thờ, cánh tủ theo kích thước yêu cầu.</div>
+</footer>
+
 <div id="dock" class="dock" role="region" aria-label="Danh sách mẫu đã chọn cho khách">
   <div class="dock-info">
     <strong id="dockTitle">Đã chọn 0 mẫu</strong>
@@ -452,10 +501,16 @@
       </div>
       <div class="modal-cta-row">
         <button id="modalCopyBtn" class="btn-copy" type="button">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
             <rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
           </svg>
-          Sao chép mã gửi vẽ
+          Copy mã
+        </button>
+        <button id="modalZaloBtn" class="btn-zalo-modal" type="button">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+          Gửi Zalo xưởng
         </button>
         <button id="modalFavBtn" class="btn-fav-modal" type="button" aria-label="Lưu mẫu vào danh sách chọn">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
@@ -816,14 +871,25 @@ $("mImg").addEventListener("click", () => {
 $("modalFavBtn").addEventListener("click", () => {
   if (state.activeItem) toggleFav(state.activeItem.id);
 });
-$("modalCopyBtn").addEventListener("click", () => {
+function buildOrderMessage() {
   const it = state.activeItem;
-  if (!it) return;
+  if (!it) return "";
   const w = $("inW").value.trim();
   const h = $("inH").value.trim();
   const spaceCtx = state.space !== "all" ? ` (${SPACES.find(s => s.id === state.space).label})` : "";
   const sizePart = (w && h) ? ` — Kích thước: ${w} × ${h} cm` : (w ? ` — Rộng: ${w} cm` : "");
-  copyText(`Mẫu ${it.code} (${it.title})${spaceCtx}${sizePart} • ${it.proc}`);
+  return `Mẫu ${it.code} (${it.title})${spaceCtx}${sizePart} • ${it.proc}`;
+}
+$("modalCopyBtn").addEventListener("click", () => {
+  const msg = buildOrderMessage();
+  if (msg) copyText(msg);
+});
+$("modalZaloBtn").addEventListener("click", async () => {
+  const msg = buildOrderMessage();
+  if (!msg) return;
+  await copyText(msg);
+  showToast("Đã copy mã mẫu — dán gửi vào Zalo Xưởng CNC Minh Thủy nhé!");
+  setTimeout(() => { window.open("https://zalo.me/0912651236", "_blank", "noopener"); }, 350);
 });
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape" && $("modal").classList.contains("open")) closeModal();
